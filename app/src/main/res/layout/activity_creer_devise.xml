@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Créer une Devise"
+            android:textSize="24sp"
+            android:layout_marginBottom="32dp" />
+        <EditText
+            android:id="@+id/et_code"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Code (3 lettres)"
+            android:inputType="textCapCharacters"
+            android:maxLength="3"
+            android:layout_marginBottom="16dp" />
+        <EditText
+            android:id="@+id/et_designation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Désignation"
+            android:layout_marginBottom="16dp" />
+        <EditText
+            android:id="@+id/et_nombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombre"
+            android:inputType="number"
+            android:layout_marginBottom="16dp" />
+        <EditText
+            android:id="@+id/et_drapeau"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Drapeau (emoji)"
+            android:layout_marginBottom="24dp" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button
+                android:id="@+id/btn_annuler"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Annuler"
+                android:layout_marginEnd="8dp" />
+            <Button
+                android:id="@+id/btn_sauvegarder"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Sauvegarder" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

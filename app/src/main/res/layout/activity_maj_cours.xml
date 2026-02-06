@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mettre à jour le Cours"
+        android:textSize="24sp"
+        android:layout_marginBottom="32dp" />
+    <Spinner
+        android:id="@+id/spinner_devise"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp" />
+    <EditText
+        android:id="@+id/et_cours"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Cours par rapport au TND"
+        android:inputType="numberDecimal"
+        android:layout_marginBottom="24dp" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button
+            android:id="@+id/btn_annuler"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Annuler"
+            android:layout_marginEnd="8dp" />
+        <Button
+            android:id="@+id/btn_sauvegarder_cours"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Sauvegarder" />
+    </LinearLayout>
+</LinearLayout>

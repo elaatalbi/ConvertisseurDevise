@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Conversion de Devises"
+        android:textSize="24sp"
+        android:layout_marginBottom="32dp" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="De"
+        android:layout_marginBottom="8dp" />
+    <Spinner
+        android:id="@+id/spinner_devise_source"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp" />
+    <EditText
+        android:id="@+id/et_montant_source"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Montant"
+        android:inputType="numberDecimal"
+        android:layout_marginBottom="24dp" />
+    <Button
+        android:id="@+id/btn_inverser"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:text="⇅"
+        android:textSize="24sp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="24dp" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Vers"
+        android:layout_marginBottom="8dp" />
+    <Spinner
+        android:id="@+id/spinner_devise_dest"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp" />
+    <TextView
+        android:id="@+id/tv_resultat"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="---"
+        android:textSize="32sp"
+        android:layout_gravity="center" />
+    <TextView
+        android:id="@+id/tv_taux_change"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="12sp"
+        android:layout_gravity="center"
+        android:layout_marginTop="8dp" />
+</LinearLayout>

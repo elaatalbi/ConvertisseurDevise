@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Convertisseur de Devises"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/purple_500"
+        android:layout_marginBottom="48dp" />
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="4dp">
+
+        <Button
+            android:id="@+id/btn_creer_devise"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="📝 Créer une Devise"
+            android:textSize="18sp"
+            style="@style/Widget.Material3.Button.TonalButton" />
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="4dp">
+
+        <Button
+            android:id="@+id/btn_maj_cours"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="💹 Mettre à jour le Cours"
+            android:textSize="18sp"
+            style="@style/Widget.Material3.Button.TonalButton" />
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="4dp">
+
+        <Button
+            android:id="@+id/btn_afficher_cours"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="📊 Afficher les Cours"
+            android:textSize="18sp"
+            style="@style/Widget.Material3.Button.TonalButton" />
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="4dp">
+
+        <Button
+            android:id="@+id/btn_conversion"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="💱 Convertir des Devises"
+            android:textSize="18sp"
+            style="@style/Widget.Material3.Button.TonalButton" />
+    </com.google.android.material.card.MaterialCardView>
+
+</LinearLayout>
